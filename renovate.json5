@@ -1,0 +1,15 @@
+{
+  extends: ["config:best-practices"],
+  minimumReleaseAge: "3 days",
+  customManagers: [
+    {
+      customType: "regex",
+      managerFilePatterns: [
+        "*.spec",
+      ],
+      matchStrings: [
+        "#\\s?renovate: datasource=(?<datasource>\\S+) depName=(?<depName>\\S+)( extractVersion=(?<extractVersion>\\S+))?\\s*Version:\\s*(?<currentValue>\\S+)",
+      ],
+    },
+  ],
+}

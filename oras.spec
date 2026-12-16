@@ -3,6 +3,7 @@
 
 %global goipath         oras.land/oras
 %global forgeurl        https://github.com/oras-project/oras
+# renovate: datasource=github-releases depName=oras-project/oras extractVersion=^v(?<version>.*)$
 Version:                1.4.0
 
 %gometa -L -f
